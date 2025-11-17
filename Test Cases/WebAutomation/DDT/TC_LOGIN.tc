@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_LOGIN</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ced475f5-93fc-486a-b75d-ea65565b5810</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>71f461b3-d858-47b2-9168-428415cb9685</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/TD_LOGIN</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>71f461b3-d858-47b2-9168-428415cb9685</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>Username</value>
+      <variableId>992dcf00-2135-4386-8991-94e578551c42</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>71f461b3-d858-47b2-9168-428415cb9685</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value> Password</value>
+      <variableId>6289cc7b-90fd-4679-8e3a-f1a4d151c520</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Jhon Doe'</defaultValue>
+      <description></description>
+      <id>992dcf00-2135-4386-8991-94e578551c42</id>
+      <masked>false</masked>
+      <name>Username</name>
+   </variable>
+   <variable>
+      <defaultValue>'ThisIsNotAPassword'</defaultValue>
+      <description></description>
+      <id>6289cc7b-90fd-4679-8e3a-f1a4d151c520</id>
+      <masked>false</masked>
+      <name>Password</name>
+   </variable>
+</TestCaseEntity>
